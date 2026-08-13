@@ -33,8 +33,8 @@ Stack
 
 
 Interests
-Hiking
-Photography
-Narrative Video Games
-Tech for Good
+- Hiking
+- Photography
+- Narrative Video Games
+- Tech for Good
 ```
