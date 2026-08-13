@@ -1,44 +1,40 @@
 <!-- Top Landscape Photo -->
-<img src="./photo.jpg" alt="Landscape header" width="100%">
+<img align="left" src="https://raw.githubusercontent.com/dmunish/dmunish/refs/heads/main/photo.jpg" alt="Landscape shi" border="0" width="350"></img>
+
 
 <br>
 
-<!-- Two Column Layout -->
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-  <tr>
-    <!-- Left Column -->
-    <td valign="top" width="50%" style="border-right: 2px dashed #8b949e; padding-right: 20px;">
+```sql
+Identity
+- Location: Rawalpindi, Pakistan
+- Education: B.E Software Engineering @ NUST
 
-### Identity
-- **Location:** Rawalpindi, Pakistan
-- **Education:** B.E Software Engineering @ NUST
-
-### Interests
-- Hiking
-- Photography
-- Narrative Video Games
-- Tech for Good
-
-    </td>
-    <!-- Right Column -->
-    <td valign="top" width="50%" style="padding-left: 40px;">
-
-### Stack
-*   **Languages:**
+Stack
+- Languages
     Python, Go, TypeScript, C++
-*   **LLMs/Agents:**
-    LangGraph, RAG, Prompt Engineering, LLM APIs, 
-*   **AI/ML:**
+
+- LLMs/Agents
+    LangGraph, RAG, Prompt Engineering, LLM APIs, MCP
+
+- AI/ML
     NumPy, Pandas, Scikit-Learn, PyTorch, HF Transformers, spaCy
-*   **Databases:**
+
+- Databases
     PostgreSQL, MySQL, FAISS, Redis
-*   **Backend:**
+
+- Backend
     FastAPI, Express, Node.js, Bun, REST APIs, JWT, RBAC
-*   **Frontend:**
+
+- Frontend
     React, Next.js, Mapbox GL, Apache ECharts
-*   **Cloud/DevOps:**
+
+- Cloud/DevOps
     GCP, Azure, Supabase, Modal, Docker, vLLM
 
-    </td>
-  </tr>
-</table>
+
+Interests
+Hiking
+Photography
+Narrative Video Games
+Tech for Good
+```
