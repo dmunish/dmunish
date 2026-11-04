@@ -1,6 +1,4 @@
-<!-- Top Landscape Photo -->
 <img align="left" src="https://raw.githubusercontent.com/dmunish/dmunish/refs/heads/main/photo.jpg" alt="Landscape shi" border="0" width="350"></img>
-
 
 <br>
 
@@ -13,17 +11,14 @@ Stack
 - Languages
     Python, Go, TypeScript, C++
 
-- LLMs/Agents
-    LangGraph, RAG, Prompt Engineering, LLM APIs, MCP
-
-- AI/ML
-    NumPy, Pandas, Scikit-Learn, PyTorch, HF Transformers, spaCy
-
 - Databases
-    PostgreSQL, MySQL, FAISS, Redis
+    PostgreSQL, MySQL, FAISS
 
 - Backend
     FastAPI, Express, Node.js, Bun, REST APIs, JWT, RBAC
+
+- ML/Agents
+    NumPy, Pandas, Scikit-Learn, PyTorch, HF Transformers, LangGraph
 
 - Frontend
     React, Next.js, Mapbox GL, Apache ECharts
