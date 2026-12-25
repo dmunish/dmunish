@@ -11,10 +11,10 @@ Stack
 - Languages: Python, Go, C++, JavaScript/TypeScript, SQL
 - Systems: Async I/O, Caching, Concurrency, Compression, Benchmarking 
 - Data: Pandas, PostgreSQL, PGMQ, FAISS
-- ML/Agents: NumPy, Pandas, Scikit-Learn, PyTorch, HF Transformers, LangGraph
+- ML/Agents: NumPy, Pandas, PyTorch, HF Transformers, LangGraph
 - Backend: FastAPI, Express, Node.js, Bun, REST APIs, JWT, RBAC
 - Frontend: React, Next.js, Astro, WebGL
-- Cloud/DevOps: GCP, Azure, Supabase, Modal, Docker, Prometheus, Grafana
+- Cloud/DevOps: GCP, Azure, Supabase, Docker, Prometheus, Grafana
 
 Interests
 - Hiking
