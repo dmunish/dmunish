@@ -8,28 +8,20 @@ Identity
 - Education: B.E Software Engineering @ NUST
 
 Stack
-- Languages
-    Python, Go, TypeScript, C++
-
-- Databases
-    PostgreSQL, MySQL, FAISS
-
-- Backend
-    FastAPI, Express, Node.js, Bun, REST APIs, JWT, RBAC
-
-- ML/Agents
-    NumPy, Pandas, Scikit-Learn, PyTorch, HF Transformers, LangGraph
-
-- Frontend
-    React, Next.js, Mapbox GL, Apache ECharts
-
-- Cloud/DevOps
-    GCP, Azure, Supabase, Modal, Docker, vLLM
-
+- Languages: Python, Go, C++, JavaScript/TypeScript, SQL
+- Systems: Async I/O, Caching, Concurrency, Compression, Benchmarking 
+- Data: Pandas, PostgreSQL, PGMQ, FAISS
+- ML/Agents: NumPy, Pandas, Scikit-Learn, PyTorch, HF Transformers, LangGraph
+- Backend: FastAPI, Express, Node.js, Bun, REST APIs, JWT, RBAC
+- Frontend: React, Next.js, Astro, WebGL
+- Cloud/DevOps: GCP, Azure, Supabase, Modal, Docker, Prometheus, Grafana
 
 Interests
 - Hiking
 - Photography
 - Narrative Video Games
 - Tech for Good
+
+Portfolio
+- thenish.dev
 ```
