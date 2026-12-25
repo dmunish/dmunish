@@ -10,8 +10,8 @@ Identity
 Stack
 - Languages: Python, Go, C++, JavaScript/TypeScript, SQL
 - Systems: Async I/O, Caching, Concurrency, Compression, Benchmarking 
-- Data: Pandas, PostgreSQL, PGMQ, FAISS
-- ML/Agents: NumPy, Pandas, PyTorch, HF Transformers, LangGraph
+- Data: PostgreSQL, PostGIS, PGMQ, Redis, Pandas, Polars
+- ML/Agents: NumPy, PyTorch, HF Transformers, FAISS, LangGraph
 - Backend: FastAPI, Express, Node.js, Bun, REST APIs, JWT, RBAC
 - Frontend: React, Next.js, Astro, WebGL
 - Infra/DevOps: GCP, Azure, Supabase, Docker, Prometheus, Grafana
