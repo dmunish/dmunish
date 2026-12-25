@@ -14,7 +14,7 @@ Stack
 - ML/Agents: NumPy, Pandas, PyTorch, HF Transformers, LangGraph
 - Backend: FastAPI, Express, Node.js, Bun, REST APIs, JWT, RBAC
 - Frontend: React, Next.js, Astro, WebGL
-- Cloud/DevOps: GCP, Azure, Supabase, Docker, Prometheus, Grafana
+- Infra/DevOps: GCP, Azure, Supabase, Docker, Prometheus, Grafana
 
 Interests
 - Hiking
